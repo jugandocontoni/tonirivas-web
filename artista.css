@@ -5,7 +5,7 @@ a{color:#f5a623;text-decoration:none}
 .logo{font-size:20px;letter-spacing:3px;color:#fff;font-weight:700}
 .nav nav a{margin-left:18px;color:#ddd;font-size:15px}
 .nav nav a:hover{color:#f5a623}
-.hero{min-height:92vh;display:flex;align-items:center;justify-content:center;text-align:center;background:linear-gradient(rgba(20,5,0,.05),rgba(11,5,2,.88)),url('hero-tonirivas.jpg') center/cover no-repeat;padding:120px 20px 60px}
+.hero{min-height:92vh;display:flex;align-items:center;justify-content:center;text-align:center;background:linear-gradient(rgba(20,5,0,.05),rgba(11,5,2,.88)),url('hero-tonirivas.jpg') center top/cover no-repeat;padding:120px 20px 60px}
 .kicker{letter-spacing:4px;text-transform:uppercase;color:#f5a623;font-size:14px}
 .hero h1{font-size:clamp(48px,10vw,110px);letter-spacing:6px;color:#fff;line-height:1.05;margin:10px 0}
 .hero-sub{font-size:clamp(18px,3vw,26px);font-style:italic;color:#f3e2b8}
