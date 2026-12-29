@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://tonirivas.com/sitemap.xml
