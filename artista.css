@@ -57,3 +57,4 @@ ul{list-style:none}
 .perfil-top .nombre{font-size:clamp(30px,6vw,46px);letter-spacing:6px;color:#fff;margin-top:14px;font-weight:700}
 .perfil-top .lema{letter-spacing:3px;text-transform:uppercase;color:#f5a623;font-size:13px;margin-top:6px}
 .perfil-top+section{padding-top:36px}
+@media(max-width:640px){.perfil-top img{width:92vw;height:92vw}}
