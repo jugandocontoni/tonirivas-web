@@ -44,3 +44,4 @@ a{color:#00e5ff;text-decoration:none}.nav{position:fixed;top:0;left:0;right:0;di
 @media(max-width:640px){.perfil{background:none!important;min-height:0!important;padding:64px 16px 10px!important;justify-content:flex-start}.perfil::before{content:'';position:relative;inset:auto;display:block;width:calc(100% + 32px);margin:0 -16px 20px;aspect-ratio:4/5;background:url('pero-estoy-demasiado-escondido-ponme-justo-al-lado.webp') 72% center/cover no-repeat}}
 .perfil .nombre{line-height:1.15}.perfil .kicker{line-height:1.6;margin:8px 0 0}.sec{padding-top:34px}.sec h1{line-height:1.25;margin:14px 0 22px}
 @media(max-width:640px){.perfil .nombre{font-size:34px}.sec{padding-top:22px}}
+@media(max-width:640px){.hero,.perfil{aspect-ratio:auto!important}}
