@@ -28,3 +28,5 @@ a{color:#00e5ff;text-decoration:none}.nav{position:fixed;top:0;left:0;right:0;di
 .perfil>*{position:relative;z-index:1}.perfil img{display:none}
 .perfil .nombre{text-shadow:0 4px 24px #000}
 @media(max-width:640px){.perfil{min-height:82svh;background-position:78% center}}
+.perfil{background-position:center top}
+@media(max-width:640px){.perfil{background-position:78% top}}
