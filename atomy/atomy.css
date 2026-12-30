@@ -23,3 +23,8 @@ a{color:#00e5ff;text-decoration:none}.nav{position:fixed;top:0;left:0;right:0;di
 .hero img{display:none}
 .hero h1{margin-top:42vh;text-shadow:0 4px 24px #000}
 @media(max-width:640px){.hero{background-position:78% center!important}.hero h1{margin-top:48vh;font-size:40px}}
+.perfil{position:relative;min-height:72svh;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;padding:0 20px 46px;background:url('pero-estoy-demasiado-escondido-ponme-justo-al-lado.webp') center/cover no-repeat}
+.perfil::before{content:'';position:absolute;inset:0;background:linear-gradient(180deg,rgba(5,11,22,.05),rgba(5,11,22,.78) 82%)}
+.perfil>*{position:relative;z-index:1}.perfil img{display:none}
+.perfil .nombre{text-shadow:0 4px 24px #000}
+@media(max-width:640px){.perfil{min-height:82svh;background-position:78% center}}
