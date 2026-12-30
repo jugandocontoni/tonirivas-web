@@ -36,3 +36,5 @@ a{color:#00e5ff;text-decoration:none}.nav{position:fixed;top:0;left:0;right:0;di
 .hero,.perfil{background-size:cover;background-position:center 38%!important}
 .hero{min-height:100svh}.perfil{min-height:88svh}
 @media(max-width:640px){.hero,.perfil{background-position:72% 30%!important}}
+.hero,.perfil{min-height:0!important;aspect-ratio:16/9;background-size:100% 100%!important;background-position:center!important;justify-content:flex-end}
+@media(max-width:640px){.hero,.perfil{aspect-ratio:4/5;background-size:cover!important;background-position:72% center!important}}
