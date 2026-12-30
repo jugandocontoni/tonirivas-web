@@ -1,0 +1,18 @@
+*{box-sizing:border-box}body{margin:0;font-family:Georgia,serif;background:#050b16;color:#eaf6ff}
+a{color:#00e5ff;text-decoration:none}.nav{position:fixed;top:0;left:0;right:0;display:flex;justify-content:space-between;align-items:center;padding:14px 22px;background:rgba(5,11,22,.92);z-index:10}
+.logo{letter-spacing:3px;font-weight:700;color:#fff}.nav nav a{margin-left:16px;color:#cfefff;font-size:14px}
+.hero{min-height:92vh;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:120px 20px 60px;background:radial-gradient(900px 480px at 50% -80px,rgba(0,229,255,.28),transparent),linear-gradient(180deg,#050b16,#081426)}
+.hero img{width:280px;max-width:86vw;border-radius:22px;border:3px solid #00e5ff;box-shadow:0 18px 44px rgba(0,229,255,.3)}
+.hero h1{font-size:clamp(38px,8vw,72px);letter-spacing:4px;margin:22px 0 8px;color:#fff}
+.kicker{letter-spacing:3px;text-transform:uppercase;color:#00e5ff;font-size:13px}
+.sub{font-style:italic;color:#bfeaff;font-size:clamp(17px,3vw,24px)}
+.btn{display:inline-block;background:#25d366;color:#fff!important;font-weight:800;font-family:Arial,sans-serif;padding:15px 30px;border-radius:999px;margin-top:26px;box-shadow:0 10px 26px rgba(37,211,102,.4)}
+.sec{max-width:1100px;margin:0 auto;padding:70px 20px}.sec h2{text-align:center;font-size:clamp(28px,5vw,42px);color:#fff}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:22px;margin-top:34px}
+.card{background:rgba(255,255,255,.045);border:1px solid rgba(0,229,255,.25);border-radius:18px;padding:24px;box-shadow:0 14px 34px rgba(0,0,0,.38)}
+.card h3{color:#7df3ff}.card p{color:#d7efff;line-height:1.7}
+.center{text-align:center}footer{text-align:center;padding:44px 20px;color:#9fc6dd;border-top:1px solid rgba(0,229,255,.18)}
+.wa{position:fixed;right:16px;bottom:16px;background:#25d366;color:#fff!important;font-weight:800;font-family:Arial,sans-serif;padding:13px 18px;border-radius:999px;box-shadow:0 8px 22px rgba(0,0,0,.4)}
+.perfil{text-align:center;padding:110px 20px 0}.perfil img{width:260px;max-width:86vw;border-radius:22px;border:3px solid #00e5ff}
+.perfil .nombre{font-size:clamp(30px,6vw,46px);letter-spacing:5px;color:#fff;font-weight:700;margin-top:14px}
+@media(max-width:640px){.nav{padding:10px 12px}.logo{font-size:14px}.nav nav{display:flex;gap:10px;overflow-x:auto;white-space:nowrap}.nav nav a{margin-left:0;font-size:13px}.hero img,.perfil img{width:92vw}}
